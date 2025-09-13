@@ -1,0 +1,18 @@
+.mim{
+    width: 50%;
+    margin: 0 auto;
+    border: 2px solid gray;
+    padding: 10px;
+}
+h1{
+    text-align: center;
+}
+table{
+    width: 50%;
+    border: 1px solid black;
+    margin: auto;
+}
+tr,td{
+    text-align: center;
+    border: 1px solid black;
+}
